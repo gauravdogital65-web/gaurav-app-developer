@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">ChatMate</string>
+    <string name="tagline">Real connections for friendship &amp; dating</string>
+    <string name="local_mode_notice">Local preview mode — profiles &amp; chats stay on this device</string>
+    <string name="tab_discover">Discover</string>
+    <string name="tab_matches">Chats</string>
+    <string name="tab_profile">Profile</string>
+    <string name="intent_dating">Dating</string>
+    <string name="intent_friends">Friends</string>
+    <string name="intent_both">Both</string>
+    <string name="verified_badge">Photo Verified</string>
+    <string name="btn_continue">Continue</string>
+    <string name="btn_save">Save Changes</string>
+    <string name="btn_apply_filters">Apply Filters</string>
+    <string name="btn_block">Block</string>
+    <string name="btn_report">Report</string>
+    <string name="btn_unblock">Unblock</string>
+</resources>
